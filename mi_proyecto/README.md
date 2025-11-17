@@ -12,7 +12,7 @@ Este proyecto es una práctica básica con Django donde se configura un entorno 
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/tu-usuario/mi_proyecto.git
+git clone https://github.com/joshisa-afk/mi_proyecto_django.git
 cd mi_proyecto
 
 # 2. Crear y activar el entorno virtual
